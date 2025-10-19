@@ -71,7 +71,7 @@ const App = () => {
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-100 p-4">
-      <div className="bg-blue-500 shadow-md rounded-2xl p-6 w-full max-w-md">
+      <div className="bg-red-500 shadow-md rounded-2xl p-6 w-full max-w-md">
         {weatherData && (
           <>
         <div className="flex flex-col items-center justify-center text-center gap-2   ">
